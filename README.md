@@ -41,6 +41,7 @@ A local-first todo app that demonstrates real-time sync between browser tabs usi
 
 - [Docker](https://docs.docker.com/get-docker/) & Docker Compose
 - [Node.js](https://nodejs.org/) 18+
+- [pnpm](https://pnpm.io/) 8+
 
 ## Setup
 
@@ -60,12 +61,12 @@ Wait a few seconds for both services to be healthy.
 
 **Frontend:**
 ```bash
-npm install
+pnpm install
 ```
 
 **API server:**
 ```bash
-cd server && npm install && cd ..
+cd server && pnpm install && cd ..
 ```
 
 ### 3. Configure environment (optional)
@@ -83,7 +84,7 @@ Default values:
 ### 4. Start the API server
 
 ```bash
-cd server && npm run dev
+cd server && pnpm dev
 ```
 
 ### 5. Start the Vite frontend
@@ -91,7 +92,7 @@ cd server && npm run dev
 In a new terminal:
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 The app runs at **http://localhost:5173**
